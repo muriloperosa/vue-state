@@ -1,5 +1,5 @@
 # Vue State
-Projeto com exemplos práticos relacionados o gerenciamento de estado através do Vue3.
+Projeto contendo exemplos relacionados aos mecanismos para gerenciamento de estado através do Vue 3.
 
 ## Project Setup
 
